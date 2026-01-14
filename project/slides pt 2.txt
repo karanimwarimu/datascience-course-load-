@@ -1,0 +1,295 @@
+📊 NON-TECHNICAL PRESENTATION (WITH PICTURES)
+🎯 Design Rule (Very Important)
+
+One message per slide
+
+One strong visual per slide
+
+Charts = insights
+
+Images = context & storytelling
+
+Slide 1 — Title / Overview
+
+Text:
+
+Reducing Risk in Aircraft Acquisition
+Data-driven insights from aviation accident data (1962–2023)
+
+🖼️ Image suggestion:
+
+High-quality photo of a commercial aircraft on runway
+
+OR airplane flying over clouds (wide, calm image)
+
+📌 Purpose: Establishes aviation context and professionalism
+
+
+
+Slide 2 — Business Understanding
+
+Text (bullets):
+
+Entering aviation is capital-intensive
+
+Aircraft safety impacts:
+
+Costs
+
+Reputation
+
+Long-term viability
+
+🖼️ Image suggestion:
+
+Simple icon set:
+
+💰 Cost
+
+⚠️ Risk
+
+🏢 Business growth
+
+OR airplane + warning icon (subtle)
+
+📌 Purpose: Makes abstract “risk” tangible
+
+Slide 3 — Why Aircraft Risk Matters
+
+Text:
+
+Poor aircraft choices increase operational and financial risk
+
+🖼️ Image suggestion:
+
+Split image:
+
+Left: damaged aircraft (controlled, non-graphic)
+
+Right: well-maintained modern aircraft
+
+📌 Purpose: Visually contrasts good vs bad decisions
+
+Slide 4 — Data Overview
+
+Text:
+
+Source: National Transportation Safety Board (NTSB)
+
+Coverage: 1962–2023
+
+~90,000 aviation incidents
+
+🖼️ Image suggestion:
+
+Screenshot or logo of NTSB
+
+OR world map with flight paths overlay
+
+📌 Purpose: Builds credibility and trust in the data
+
+Slide 5 — Data Preparation (High Level)
+
+Text:
+
+Removed duplicates
+
+Fixed missing values
+
+Standardized aircraft categories
+
+Cleaned dates and locations
+
+🖼️ Image suggestion:
+
+Simple data pipeline diagram
+
+Raw data → Clean data → Insights
+
+OR icons:
+
+🧹 Cleaning
+
+📊 Analysis
+
+📌 Purpose: Explains effort without technical overload
+
+Slide 6 — Analysis 1: Aircraft Category Risk
+
+📊 Chart:
+Bar chart — accident frequency by aircraft category
+
+🖼️ Supporting image:
+
+Small image of:
+
+Single-engine aircraft
+
+Multi-engine jet
+
+📌 Purpose: Helps stakeholders recognize aircraft types visually
+
+Slide 7 — Key Insight (Category Risk)
+
+Text (large):
+
+Multi-engine turbine aircraft have significantly lower accident rates
+
+🖼️ Image suggestion:
+
+Photo of commercial jet engines
+
+OR aircraft schematic highlighting multiple engines
+
+📌 Purpose: Reinforces the insight visually
+
+Slide 8 — Analysis 2: Engine Type & Severity
+
+📊 Chart:
+Stacked bar chart — engine type vs accident severity
+
+🖼️ Supporting image:
+
+Diagram showing:
+
+Turbofan
+
+Turboprop
+
+Piston engine
+
+📌 Purpose: Makes engine types understandable to non-engineers
+
+Slide 9 — Key Insight (Engine Type)
+
+Text:
+
+Turbine-powered engines are associated with fewer fatal accidents
+
+🖼️ Image suggestion:
+
+Close-up image of turbofan engine
+
+Minimal, clean background
+
+📌 Purpose: Strengthens recall of recommendation
+
+Slide 10 — Analysis 3: Operator Type
+
+📊 Chart:
+Accidents by operator type (commercial vs private)
+
+🖼️ Supporting image:
+
+Icons:
+
+🏢 Commercial airline
+
+👤 Private aircraft
+
+📌 Purpose: Clarifies operator differences instantly
+
+Slide 11 — Recommendations (Visual Summary)
+
+Text (icons + text):
+
+✈️ Multi-engine aircraft
+
+⚙️ Turbine-powered engines
+
+🏢 Commercial operating models
+
+🖼️ Image suggestion:
+
+3-column layout with:
+
+Aircraft icon
+
+Engine icon
+
+Operations icon
+
+📌 Purpose: Easy-to-remember executive summary
+
+Slide 12 — Business Impact
+
+Text:
+
+Lower accident risk
+
+Reduced insurance costs
+
+Stronger long-term profitability
+
+🖼️ Image suggestion:
+
+Upward arrow / growth chart
+
+Plane taking off (symbol of growth)
+
+📌 Purpose: Ties analysis directly to business value
+
+Slide 13 — Next Steps
+
+Text:
+
+Add cost & maintenance data
+
+Compare manufacturers
+
+Build risk scoring model
+
+🖼️ Image suggestion:
+
+Roadmap graphic
+
+Step-by-step arrow diagram
+
+📌 Purpose: Shows strategic thinking beyond analysis
+
+Slide 14 — Thank You
+
+Text:
+
+Thank you
+Questions?
+
+Footer:
+Your Name
+LinkedIn profile
+
+🖼️ Image suggestion:
+
+Clean airplane silhouette
+
+Soft aviation-themed background
+
+📌 Purpose: Professional closing
+
+🎨 DESIGN TOOLS YOU SHOULD USE
+
+Icons: Flaticon, Noun Project, Material Icons
+
+Images: Unsplash, Pexels (search “aircraft”, “aviation”)
+
+Slides: PowerPoint / Google Slides
+
+Colors: White + dark blue + gray (aviation theme)
+
+🚀 Pro Tip (Grading & Interviews)
+
+If asked why images:
+
+“The visuals help non-technical stakeholders quickly connect the data insights to real-world aircraft and business decisions.”
+
+If you want next, I can:
+
+Match exact images to your slides
+
+Create a PowerPoint layout
+
+Write speaker notes
+
+Review your actual slides for grading alignment
+
+Just tell me 👍

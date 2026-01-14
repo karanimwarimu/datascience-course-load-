@@ -1,0 +1,56 @@
+
+
+
+
+
+
+## Key Visualizations
+
+### 1. Acciddent Distribution According to Weather conditions 
+This visualization shows that most aircraft accidents occur during normal weather conditions. Faulty instruments and plane gaugues might not be the case.
+So pilot decisions and experience contribute to most accidents. 
+
+### 2. Top 50 Aircraft Makes by Total Accidents
+Some of the makes with less  accidents include : 
+    * Zilz
+    * zukowaski
+    * Zwart
+    * drone
+    * Zlin Aviation
+
+### 3.  Top 50 Aircraft Models by Total Accidents
+Some of the models with less  accidents include : 
+    * Zenith CH-701 
+    * zodiac 
+    * Zodiac CH-601-H
+    * Zodiac CH601XL
+    * Sportstar
+
+### 4.  AIRCRAFT (MAKE AND MODEL) AND ACCIDENT OCCURENCE CONCLUSION
+
+The aircraft with the highest uninjured count was : 
+ * MCDONNEL DOUGHLAS | DC9
+ 
+There were several  aircrafts  with very few uninjured which include : 
+   * Cesna | 140 
+   * Cesna | 4018
+   * Piper | 94-28-161
+   * Beech | V358
+   * Cesna | 172
+   * Cesna | 150L
+   * Bell  | 206L
+   * Piper | 24-180
+
+---
+
+## Conclusion
+
+### Key Findings:
+1. Pilot decisions and experience contribute to most accidents. 
+2. Modern engine technologies are associated with reduced accident severity.
+3. Commercial aviation frameworks provide safer operational environments.
+
+### Business Recommendation:
+The company should prioritize multi-engine, turbine-powered aircraft and operate under commercial aviation standards when entering the aviation market.
+
+
